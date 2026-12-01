@@ -73,4 +73,4 @@ The subsystem ID is stored as the low 8 bits with a range of `0–255`. Writing 
 
 ## Subsystem ID Voice Query
 
-With the radio powered off, turn the channel selector to 3. Hold PTT and side key 1 while powering on. The voice prompt has the form `X power on (encrypted) 3`, where `X` is the decimal subsystem ID.
+With the radio powered off, turn the channel selector to 3. Hold PTT and side key 1 while powering on. The voice prompt has the form `X power on (encrypt) 3`, where `X` is the decimal subsystem ID. For example, if the Subsystem ID is 123, and if channel 3 is GMSK digital channel, the prompt will be "One two three Power on Encrypt Three". Another example, if the Subsystem ID is 5, and if channel 3 is analog channel, the prompt will be "Five Power on Three".
