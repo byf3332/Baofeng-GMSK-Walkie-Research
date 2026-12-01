@@ -4,19 +4,21 @@
 
 Encode the ASCII dealer code with Base64, take the first 16 bytes, then pad on the right with `00` to 16 bytes.
 
+The Name field is reproduced as-is from the dealer CPS. Most entries appear to be Chinese personal names, possibly identifying the individual dealer associated with each subsystem ID.
+
 | Dealer code | Programming password | Name | Subsystem ID |
 | --- | --- | --- | --- |
-| `POFUNG` | `UE9GVU5H` | Export trial | 0 |
-| `CN59500` | `Q041OTUwMA==` | Baofeng | 1 |
-| `CN59501` | `Q041OTUwMQ==` | Wang Qinghong | 2 |
-| `CN59502` | `Q041OTUwMg==` | Wang Xinyuan | 3 |
-| `CN59503` | `Q041OTUwMw==` | Li Muwang | 4 |
-| `CN59504` | `Q041OTUwNA==` | Wang Jingsong | 5 |
-| `CN02801` | `Q04wMjgwMQ==` | Deng Xiaosong | 6 |
-| `CN02501` | `Q04wMjUwMQ==` | Jiang Keming | 7 |
-| `CN53601` | `Q041MzYwMQ==` | Zhang Lili | 8 |
-| `CN93101` | `Q045MzEwMQ==` | Chen Jun | 9 |
-| `CN53201` | `Q041MzIwMQ==` | Wu Duanle / Suofei | 10 |
+| `POFUNG` | `UE9GVU5H` | 外贸体验版 | 0 |
+| `CN59500` | `Q041OTUwMA==` | 宝锋 | 1 |
+| `CN59501` | `Q041OTUwMQ==` | 王青红 | 2 |
+| `CN59502` | `Q041OTUwMg==` | 王鑫源 | 3 |
+| `CN59503` | `Q041OTUwMw==` | 李木旺 | 4 |
+| `CN59504` | `Q041OTUwNA==` | 王景松 | 5 |
+| `CN02801` | `Q04wMjgwMQ==` | 邓小松 | 6 |
+| `CN02501` | `Q04wMjUwMQ==` | 姜克明 | 7 |
+| `CN53601` | `Q041MzYwMQ==` | 张丽丽 | 8 |
+| `CN93101` | `Q045MzEwMQ==` | 陈军 | 9 |
+| `CN53201` | `Q041MzIwMQ==` | 吴端乐 / Suofei | 10 |
 | `CN53901` | `Q041MzkwMQ==` | LZF | 11 |
 
 ## Writing the Subsystem ID
